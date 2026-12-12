@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "java-defect-detection"
+version = "0.1.0"
+description = "Detection of likely defects in Java code with static analysis and machine learning"
+requires-python = ">=3.10"
+dependencies = ["tree-sitter==0.27.0", "tree-sitter-java==0.23.5"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
