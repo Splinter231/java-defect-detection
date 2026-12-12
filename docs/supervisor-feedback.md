@@ -25,7 +25,7 @@ I received the review on the day of the submission. I fixed the points that chan
 | R4 | Choose one role for machine learning | Done: the model predicts defective methods; SpotBugs and PMD are only baselines | `docs/proposal.md`, Section 4 |
 | R5 | Define measurable success criteria | Partly done: false positives added to the metrics; target values will be set and justified after the first experiment with simple baselines (DIP-29) | `docs/evaluation-plan.md`, Section 5 |
 | R6 | Make the explanation mechanism concrete | Planned: explanation design in stage 5 (DIP-30), after the features are fixed (DIP-26) | — |
-| R7 | Define a minimum viable product | Planned: MVP in the project plan at the start of stage 3 (DIP-56). Partly done: the first version has two categories | — |
+| R7 | Define a minimum viable product | Done on 12 December: two categories, one model, full pipeline, reproducible evaluation | `docs/project-plan.md`, Section 3 |
 | R8 | Present the interview as preliminary evidence; interview practising developers | Done in the text; 1–2 interviews with practising developers planned for November 2026 | `docs/relevance.md`, Section 5 |
 | R9 | Position the web application as the first version and choose the primary user | Done: primary user is Java developers; an IDE plugin or CI check can use the same API later | `docs/proposal.md`, Sections 5 and 11 |
 | R10 | Define the ground truth and when a detection is correct | Done: the unit is the method; a reported method is correct if the fix changed it; unchanged methods are "not known to be defective" | `docs/evaluation-plan.md`, Sections 2 and 4 |
