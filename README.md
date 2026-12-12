@@ -36,7 +36,7 @@ Supervisor: Aigerim Bakiyeva
 
 ## Status
 
-Analysis and design are done for pre-defense 1. Development starts with the training data and the Java parser (see the [project plan](docs/project-plan.md)).
+Analysis and design were done for pre-defense 1. Development has started: the Java parser and the code metrics are ready (DIP-22, DIP-23). Next are the training data and the rule checks (see the [project plan](docs/project-plan.md)).
 
 ## Technologies
 
@@ -79,4 +79,18 @@ Task tracker (YouTrack): https://java-defect-detection.youtrack.cloud/issues/DIP
 
 ## Setup and run
 
-Will be added with the first working version.
+Requires Python 3.10 or newer.
+
+```
+pip install -r requirements.txt
+pip install -e .
+pytest
+```
+
+List the methods of a Java project with their code metrics:
+
+```
+python -m defect_detection.scan path/to/java/project --output methods.csv
+```
+
+The web application will be added in stage 6.
